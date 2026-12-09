@@ -1,4 +1,6 @@
 """ Calculator UI using Tkinker """
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 import tkinter as tk
 from calculator import add, sub, mul, div
 
